@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form</title>
+    <meta name="author" content="Gustavo Camargo">
+    <meta name="description"
+        content="A product review form for the WDD 131 course allowing users to rate products and submit feedback.">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
+    <main>
+        <form action="review.html" method="get">
+            <label for="product">Product Name</label><span class="required">*</span>
+            <select name="product" id="product" required>
+                <option value="" disabled selected>Choose a Product...</option>
+            </select>
+            <div>
+                <p>Overall Rating</p><span class="required">*</span>
+            </div>
+            <div class="stars">
+                <div>
+                    <label for="star1">&star;</label>
+                    <input type="radio" id="star1" name="rating" value="1" required>
+                </div>
+                <div>
+                    <label for="star2">&star;&star;</label>
+                    <input type="radio" id="star2" name="rating" value="2" required>
+                </div>
+                <div>
+                    <label for="star3">&star;&star;&star;</label>
+                    <input type="radio" id="star3" name="rating" value="3" required>
+                </div>
+                <div>
+                    <label for="star4">&star;&star;&star;&star;</label>
+                    <input type="radio" id="star4" name="rating" value="4" required>
+                </div>
+                <div>
+                    <label for="star5">&star;&star;&star;&star;&star;</label>
+                    <input type="radio" id="star5" name="rating" value="5" required>
+                </div>
+            </div>
+            <div class="date">
+                <label for="installDate">Date of Installation</label><span class="required">*</span>
+                <input type="date" id="installDate" name="installation" required>
+            </div>
+            <div>
+                <p>Which features did you find useful in the product? (Check all that apply)</p>
+            </div>
+            <div class="boxes">
+                <input type="checkbox" id="durability" name="features" value="Durability">
+                <label for="durability">Durability</label>
+                <input type="checkbox" id="ease" name="features" value="Ease">
+                <label for="ease">Ease to Use</label>
+                <input type="checkbox" id="performance" name="features" value="Performance">
+                <label for="performance">Performance</label>
+                <input type="checkbox" id="design" name="features" value="Design">
+                <label for="design">Design</label>
+            </div>
+
+            <div>
+                <label for="review">Written Review <span>(Optional)</span></label>
+                <textarea name="review" id="review"></textarea>
+            </div>
+
+            <div>
+                <label for="userName">Your Name <span>(Optional)</span></label>
+                <input type="text" id="userName" name="userName">
+            </div>
+
+            <div>
+                <input type="submit" value="Post Review">
+            </div>
+        </form>
+
+
+    </main>
+
+    <footer>
+        <p>©<span id="currentyear"></span>🎶 Gustavo Camargo 🎶 Bolivia</p>
+        <p id="lastModified"></p>
+    </footer>
+
+</body>
+
+</html>

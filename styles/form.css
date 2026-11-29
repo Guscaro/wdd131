@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: lightcyan;
+    min-height: 100vh;
+
+}
+
+header {
+    background: #2b4c7e;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+main {
+    margin: 0px 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+label[for="product"] {
+    display: inline;
+
+
+}
+
+.required {
+    color: red;
+    padding: 5px;
+
+}
+
+select {
+    width: 100%;
+    background-color: #ffffff;
+    height: 35px;
+    margin-bottom: 15px;
+    border: none;
+    margin-top: 5px;
+}
+
+p {
+    display: inline;
+    font-weight: bold;
+}
+
+.stars {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    margin-top: 5px;
+
+}
+
+.stars div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.date label {
+    display: inline;
+
+}
+
+.date input {
+    width: 100%;
+    height: 35px;
+    margin-bottom: 30px;
+    margin-top: 5px;
+}
+
+.boxes {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 10px;
+
+}
+
+label[for="review"] {
+    display: block;
+    margin-top: 30px;
+}
+
+textarea {
+    height: 100px;
+    width: 100%;
+    margin-top: 5px;
+}
+
+label[for="userName"] {
+    display: block;
+    margin-top: 30px;
+    margin-bottom: 5px;
+}
+
+input[type="text"] {
+    width: 100%;
+    height: 35px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    height: 35px;
+    background-color: #ffffff;
+    font-weight: bold;
+    margin-top: 20px;
+    border: 1px solid black;
+    font-size: 1rem;
+}
+
+.confirmation {
+    display: grid;
+    text-align: center;
+    padding: 3rem;
+}
+
+
+
+footer {
+    background-color: #2b4c7e;
+    padding: 30px;
+    margin-top: auto;
+    text-align: center
+}
+
+footer p {
+    color: white;
+    margin: 1px 0;
+
+}
+
+#lastModified {
+    color: yellow;
+}

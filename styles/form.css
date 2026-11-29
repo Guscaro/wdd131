@@ -7,7 +7,6 @@
 body {
     display: flex;
     flex-direction: column;
-    background-color: lightcyan;
     min-height: 100vh;
 
 }
@@ -15,13 +14,15 @@ body {
 header {
     background: #2b4c7e;
     color: #ffffff;
-    padding: 20px;
+    padding: 10px;
     text-align: center;
-    margin-bottom: 50px;
+    margin-bottom: 30px;
 }
 
 main {
-    margin: 0px 20px;
+    margin: 0px ;
+    background-color: lightcyan;
+    padding: 20px;
 }
 
 label {
@@ -119,6 +120,7 @@ input[type="submit"] {
     margin-top: 20px;
     border: 1px solid black;
     font-size: 1rem;
+    cursor: pointer;
 }
 
 .confirmation {
@@ -131,7 +133,7 @@ input[type="submit"] {
 
 footer {
     background-color: #2b4c7e;
-    padding: 30px;
+    padding: 20px;
     margin-top: auto;
     text-align: center
 }
@@ -144,4 +146,18 @@ footer p {
 
 #lastModified {
     color: yellow;
+}
+
+@media (min-width: 600px) {
+    form {
+        padding: 2rem;
+    }
+
+    body {
+        font-size: 1.3rem;
+    }
+
+    footer {
+        margin-top: 30px;
+    }
 }

@@ -1,0 +1,131 @@
+@media (min-width: 900px) {
+    :root {
+    --primary-color: #2B4162;
+    --accent-color: #B84A2E;
+    --background-color: #F1EFEA;
+    --text-color: #1E1E1E;
+    --heading-font: 'Roboto Condensed', sans-serif;
+    --body-font: 'Monserrat', sans-serif;
+    }
+    #menu {
+        display: none;
+    }
+
+    header {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        padding: 15px 10px;
+    }
+
+
+
+    #navigation {
+        display: block;
+        justify-self: end;
+        
+
+    }
+
+    #navigation ul {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        font-size: 1.2rem;
+        margin-right: 5px;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 30px;
+        width: 100%;;
+        margin: 30px auto;
+        padding: 0 20px;
+        
+    }
+
+    .hero img + h1 {
+        grid-column: 2 / 3;
+        width: 100%;
+        max-height: 380px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-left: 30px;
+    }
+
+    .hero div {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+        text-align: left;
+        
+    }
+
+    .hero div p {
+        margin-top: 50px;
+    }
+
+    .hero h1 {
+        padding: 0 0 250px;
+        padding-right: 100px;
+    
+    }
+
+    .hero > h1:first-child,
+    .hero > p {
+        grid-column: 1 / 3;
+        width: 100%;
+        text-align: center;
+        max-width: none;
+        margin: 0 auto;
+        padding: 0;
+        
+    }
+
+
+    #guides {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        max-width: none;
+        width: 100%;
+        margin: 33px 0;
+        padding: 0 20px;
+    }
+
+    #guides article {
+        border: none;
+    }
+
+    #guides article img {
+        border-radius: 6px;
+        height: 350px;
+        width: 100%;
+        object-fit: cover;
+    
+    }
+
+    .car-guides {
+        margin-left: 30px;
+        
+        
+    }
+
+    .hero p {
+        font-size: 1.4rem;
+        margin-left: 15px;
+        
+        
+    }
+
+
+    
+}
+
+
+
+
+
+
+

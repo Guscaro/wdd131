@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyday Auto Guide | Brakes and Tires Basics</title>
+    <meta name="author" content="Gustavo Camargo">
+    <meta name="description" content="A web page to check Tires and Brakes for cars.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="scripts/auto-guide.js" defer></script>
+    <link rel="stylesheet" href="styles/everyday-auto-guide.css">
+    <link rel="stylesheet" href="styles/everyday-auto-guide-large.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/car_repair_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="50" height="50">
+        <a href="index.html" class="home">Everyday Auto Guide</a>
+        <button type="button" id="menu" aria-label="Toggle navigation menu"></button>
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fluids.html">Fluid and Filters</a></li>
+                <li><a href="brakes-tires.html">Brakes and Tires</a></li>
+                <li><a href="warning-lights.html">Warning Lights</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Brakes and Tires Basics</h1>
+            <p>Regularly inspecting your tires and brakes helps prevent blowouts, improves stopping distance, and keeps
+                you safe in all road conditions.</p>
+        </section>
+
+        <div id="guides">
+            <article>
+                <img src="images/tire-pressure-image.jpg"
+                    alt="Checking tire air pressure with a handheld digital pressure gauge" loading="lazy" width="600"
+                    height="400">
+                <div>
+                    <h2>Tire Air Pressure (PSI)</h2>
+                    <p>Checking cold tire pressure with a gauge against the sticker inside the driver's door jamb.</p>
+                </div>
+            </article>
+
+
+
+            <article>
+                <img src="images/tire-depth-image.jpg"
+                    alt="Inserting a penny upside down into tire tread grooves to measure depth" loading="lazy"
+                    width="600" height="400">
+                <div>
+                    <h2>Tire Tread Depth (The Penny Test)</h2>
+                    <p>Placing a penny head-down into the tread grooves to see if Lincoln's head is covered.</p>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/brake-pad-image.jpg" alt="Close-up view of a car disc brake rotor and brake caliper"
+                    loading="lazy" width="600" height="400">
+                <div>
+                    <h2>Brake Pad Warning Signs</h2>
+                    <p>Listening for high-pitched squealing, grinding noises, or feeling a soft/vibrating brake pedal
+                    </p>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/tire-rotation-image.jpg" alt="Mechanic rotating car tires to ensure even tread wear"
+                    loading="lazy" width="600" height="400">
+                <div>
+                    <h2>Tire Rotation</h2>
+                    <p>Rotating tires every 5,000 - 7,500 miles so all four wear evenly</p>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/spare-tire-image.jpg"
+                    alt="Inspecting the spare tire, jack, and lug wrench inside a car trunk" loading="lazy" width="600"
+                    height="400">
+                <div>
+                    <h2>Spare Tire Check</h2>
+                    <p>Open the trunk to make sure the spare tire is properly inflated and that the car jack and lug
+                        wrench are inside before a flat tire happens.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>©<span id="currentyear"></span>🎶 Gustavo Camargo 🎶 Bolivia</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyday Auto Guide | Dashboard Warning Lights</title>
+    <meta name="author" content="Gustavo Camargo">
+    <meta name="description" content="A web page to check warning lights in the dashboard for cars.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="scripts/auto-guide.js" defer></script>
+    <link rel="stylesheet" href="styles/everyday-auto-guide.css">
+    <link rel="stylesheet" href="styles/everyday-auto-guide-large.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/car_repair_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="50" height="50">
+        <a href="index.html" class="home">Everyday Auto Guide</a>
+        <button type="button" id="menu" aria-label="Toggle navigation menu"></button>
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fluids.html">Fluid and Filters</a></li>
+                <li><a href="brakes-tires.html">Brakes and Tires</a></li>
+                <li><a href="warning-lights.html">Warning Lights</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <h1>Dashboard Warning Lights</h1>
+            <p>Understanding your dashboard symbols helps you react safely. Red lights usually mean an urgent issue that
+                requires pulling over right away, while yellow or amber lights signal a system that needs attention
+                soon.</p>
+        </section>
+        <section class="lights-explorer">
+            <h2>Common Dashboard Symbols</h2>
+            <div class="buttons">
+                <button type="button" class="light-btn" data-filter="all">All Lights</button>
+                <button type="button" class="light-btn" data-filter="urgent">Urgent (Red)</button>
+                <button type="button" class="light-btn" data-filter="caution">Caution (Amber)</button>
+                <div id="lights-container" class="lights-grid"></div>
+
+            </div>
+
+        </section>
+
+        <section id="maintenance-section" class="maintenance-log">
+            <h2>Track Your Car Maintenance</h2>
+            <p>Log your recent oil change, tire rotation, or brake check below to save a reminder in your browser.</p>
+            <form id="maintenance-form">
+                <label for="service-type">Maintenance Type</label>
+                <select id="service-type" name="serviceType" required>
+                    <option value="" disabled selected>Select Service...</option>
+                    <option value="Oil Change">Oil Change</option>
+                    <option value="Tire Rotation">Tire Rotation</option>
+                    <option value="Brake Check">Brake Check</option>
+                    <option value="Coolant Check">Coolant Check</option>
+                    <option value="Air Filter">Air Filter</option>
+                </select>
+
+                <label for="mileage">Current Mileage</label>
+                <input type="number" id="mileage" name="mileage" placeholder="65000" required>
+
+                <label for="service-date">Date Completed</label>
+                <input type="date" id="service-date" name="serviceDate" required>
+
+                <label for="notes">Notes (Optional)</label>
+                <input type="text" id="notes" name="notes" placeholder="...">
+
+                <button type="submit">Save Maintenance Record</button>
+            </form>
+            <div id="saved-records"></div>
+
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <p>©<span id="currentyear"></span>🎶 Gustavo Camargo 🎶 Bolivia</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyday Auto Guide | Fluid and Filter Checks</title>
+    <meta name="author" content="Gustavo Camargo">
+    <meta name="description" content="A web page to check fluids and filters for cars.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="scripts/auto-guide.js" defer></script>
+    <link rel="stylesheet" href="styles/everyday-auto-guide.css">
+    <link rel="stylesheet" href="styles/everyday-auto-guide-large.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/car_repair_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="50" height="50">
+        <a href="index.html" class="home">Everyday Auto Guide</a>
+        <button type="button" id="menu" aria-label="Toggle navigation menu"></button>
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fluids.html">Fluid and Filters</a></li>
+                <li><a href="brakes-tires.html">Brakes and Tires</a></li>
+                <li><a href="warning-lights.html">Warning Lights</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Fluid and Filter Checks</h1>
+            <p>People should check Fluid and Filters to avoid issues in the engine and other components of cars.</p>
+        </section>
+
+        <div id="guides">
+            <article>
+                <img src="images/engine-oil-image.jpg" alt="Checking engine oil level with a metal dipstick"
+                    loading="lazy" width="600" height="400">
+                <div>
+                    <h2>Engine Oil</h2>
+                    <p>To check your engine oil, park on level ground, turn off the engine, wait 5-15 minutes for the
+                        oil to settle, and read the level and condition on the dipstick</p>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/coolant-image.jpg" alt="Inspecting the translucent engine coolant reservoir tank"
+                    loading="lazy" width="600" height="400">
+                <div>
+                    <h2>Engine Coolant</h2>
+                    <p>To check your engine coolant level safely, park on level ground, let the engine cool completely,
+                        and read the fluid line on the translucent coolant reservoir against its minimum and maximum
+                        marks.</p>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/brake-fluid-image.jpg" alt="Checking brake fluid level between the MIN and MAX lines"
+                    loading="lazy" width="600" height="400">
+                <div>
+                    <h2>Brake Fluid</h2>
+                    <p>Park on level ground with the engine off and cool, pop the hood, and check that the brake fluid
+                        sits between the MIN and MAX lines on the reservoir while looking clear to light amber.</p>
+                </div>
+            </article>
+
+
+
+            <article>
+                <img src="images/engine-oil-filter-image.jpg" alt="Inspecting a clean rectangular engine air filter"
+                    loading="lazy" width="600" height="400">
+                <div>
+                    <h2>Engine Air Filter</h2>
+                    <p>To check your engine air filter, turn off the engine, pop the hood, open the black plastic air
+                        filter box, and inspect the filter for heavy dirt, damage, or blocked light.</p>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/windshiel-fluid-image.jpg"
+                    alt="Locating the windshield washer fluid reservoir with spray symbol" loading="lazy" width="600"
+                    height="400">
+                <div>
+                    <h2>Windshield Washer Fluid</h2>
+                    <p>Park on a level surface, turn off the engine, pop the hood, and look for the translucent
+                        reservoir tank with a windshield-and-spray symbol on the cap</p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>©<span id="currentyear"></span>🎶 Gustavo Camargo 🎶 Bolivia</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

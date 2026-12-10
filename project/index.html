@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyday Auto Guide | Beginner Car Maintenance</title>
+    <meta name="author" content="Gustavo Camargo">
+    <meta name="description"
+        content="A web site that will serve as a resource for everyday drivers who want to take better care of their vehicles.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="scripts/auto-guide.js" defer></script>
+    <link rel="stylesheet" href="styles/everyday-auto-guide.css">
+    <link rel="stylesheet" href="styles/everyday-auto-guide-large.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/car_repair_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="50" height="50">
+        <a href="index.html" class="home">Everyday Auto Guide</a>
+        <button type="button" id="menu" aria-label="Toggle navigation menu"></button>
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fluids.html">Fluid and Filters</a></li>
+                <li><a href="brakes-tires.html">Brakes and Tires</a></li>
+                <li><a href="warning-lights.html">Warning Lights</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/car-image.jpg" alt="Red sports coupe parked outdoors" width="600" height="400">
+            <h1>Simple Maintenance for Everyday Drivers</h1>
+            <div>
+                <p> Learn how to check essential fluids, inspect tire tread and brakes, and decode dashboard warning
+                    lights right at home. Basic preventative care saves money on mechanic visits and helps keep you safe
+                    from unexpected breakdowns.</p>
+                <a href="#guides" class="car-guides">Explore Car Guides</a>
+            </div>
+        </section>
+
+        <div id="guides">
+            <article>
+                <img src="images/fluids-image.jpg" loading="lazy" alt="Checking fluids under the car hood" width="600"
+                    height="400">
+                <div>
+                    <h2>Fluid and Filters</h2>
+                    <p>Learn how to check engine oil, coolant, brake fluid, and air filters in minutes with simple
+                        visual
+                        inspections.</p>
+                    <a href="fluids.html">Read Fluid and Filters Guide</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/brakes-tires-image.jpg" loading="lazy" alt="Checking brakes for cars" width="600"
+                    height="400">
+                <div>
+                    <h2>Brakes and Tires</h2>
+                    <p>Use the penny test to check tire tread depth, measure air pressure, and spot early signs of worn
+                        brake pads.</p>
+                    <a href="brakes-tires.html">Read Brakes and Tires Guide</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="images/warning-lights-image.jpg" loading="lazy"
+                    alt="Checking warning lights in cars dashboard" width="600" height="400">
+                <div>
+                    <h2>Warning Lights</h2>
+                    <p>Decode common dashboard symbols and know immediately when it is safe to keep driving or time to
+                        pull
+                        over.</p>
+                    <a href="warning-lights.html">Read Warning Lights Guide</a>
+                </div>
+            </article>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>©<span id="currentyear"></span>🎶 Gustavo Camargo 🎶 Bolivia</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

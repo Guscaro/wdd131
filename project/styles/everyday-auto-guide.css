@@ -4,7 +4,7 @@
     --background-color: #F1EFEA;
     --text-color: #1E1E1E;
     --heading-font: 'Roboto Condensed', sans-serif;
-    --body-font: 'Monserrat', sans-serif;
+    --body-font: 'Montserrat', sans-serif;
 }
 
 
@@ -311,7 +311,7 @@ footer {
     background-color: var(--primary-color);
     padding: 10px;
     margin-top: 20px;
-    
+
 }
 
 footer p {

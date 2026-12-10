@@ -1,12 +1,4 @@
 @media (min-width: 900px) {
-    :root {
-    --primary-color: #2B4162;
-    --accent-color: #B84A2E;
-    --background-color: #F1EFEA;
-    --text-color: #1E1E1E;
-    --heading-font: 'Roboto Condensed', sans-serif;
-    --body-font: 'Monserrat', sans-serif;
-    }
     #menu {
         display: none;
     }
@@ -40,7 +32,7 @@
         grid-template-columns: 1fr 1fr;
         align-items: center;
         gap: 30px;
-        width: 100%;;
+        width: 100%;
         margin: 30px auto;
         padding: 0 20px;
         
